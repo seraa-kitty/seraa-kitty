@@ -2,4 +2,4 @@
 
 ![](https://komarev.com/ghpvc/?username=USERNAME&color=blueviolet) 
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31wgdmni3yzhbm7d3q42do46irtu&cover_image=true&theme=default&show_offline=false&background_color=ffffff&interchange=true&profanity=false&hide_remaster=false&bar_color=ff7db3)](https://github.com/kittinan/spotify-github-profile)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31wgdmni3yzhbm7d3q42do46irtu&cover_image=false&theme=default&show_offline=false&background_color=ffffff&interchange=true&profanity=false&hide_remaster=false&bar_color=ff7db3)](https://spotify-github-profile.kittinanx.com/api/view?uid=31wgdmni3yzhbm7d3q42do46irtu&redirect=true)
