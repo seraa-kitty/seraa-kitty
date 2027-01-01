@@ -22,6 +22,8 @@ I'm a multifandom guy!
 ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
 
 i really love The Beatles btw :3
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31wgdmni3yzhbm7d3q42do46irtu&cover_image=true&theme=default&show_offline=false&background_color=ffffff&interchange=true&profanity=false&hide_remaster=false&bar_color=ff4ab1)](https://spotify-github-profile.kittinanx.com/api/view?uid=31wgdmni3yzhbm7d3q42do46irtu&redirect=true)
 I'm Stay Gold malewife ;) 
 
 ────୨ৎ────
